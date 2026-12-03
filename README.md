@@ -15,6 +15,7 @@ Claude Code の判断待ちを 1 枚のボードに集約する仕組みと、Ag
 #### Writing
 
 - [Claude Codeの判断待ちを集約し、65件の判断ログを集計した](https://zenn.dev/ryskokmt/articles/db91969413acf9) — Zenn（個人）
+- [ソフトウェアを作るコストが下がっても、持ち続けるコストは下がるのか](https://zenn.dev/ryskokmt/articles/78e7a78475c382) — Zenn（個人）
 - [氏名が違うのは、データ不整合なのか](https://zenn.dev/handy_inc/articles/bbbd18375bf65c) — Zenn（ハンディ株式会社）
 
 プロテインが好きです💪
