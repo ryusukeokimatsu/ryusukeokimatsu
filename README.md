@@ -1,21 +1,21 @@
 ### Ryusuke Okimatsu
 
-ソフトウェアエンジニアです。エレベータ業界からIT業界に移りました。
+ソフトウェアエンジニアです。エレベータ業界から広告業界を経て、教育業界に移りました。
 
-今は Claude Code に仕事を任せるための仕組みを作っています。
+音楽と筋トレとプロテインが好きです💪
 
 #### Projects
 
+**[木星がもどるまで](https://mokusei-game.pages.dev)**
+
+届かなかった手紙と、木星の星空をめぐる物語です。
+
 **[your-turn](https://github.com/ryusukeokimatsu/your-turn)**
 
-Claude Code の判断待ちを 1 枚のボードに集約する仕組みと、Agent Skills 一式。
-
-人は判断だけをして、ほかは AI が進める形にしています。
+自分の判断待ちをブラウザ上の個人用ボード 1 枚に集める、「判断の集約」を行う Claude Code プラグインです。
 
 #### Writing
 
 - [Claude Codeの判断待ちを集約し、65件の判断ログを集計した](https://zenn.dev/ryskokmt/articles/db91969413acf9) — Zenn（個人）
 - [ソフトウェアを作るコストが下がっても、持ち続けるコストは下がるのか](https://zenn.dev/ryskokmt/articles/78e7a78475c382) — Zenn（個人）
 - [氏名が違うのは、データ不整合なのか](https://zenn.dev/handy_inc/articles/bbbd18375bf65c) — Zenn（ハンディ株式会社）
-
-プロテインが好きです💪
