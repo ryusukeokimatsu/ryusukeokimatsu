@@ -4,11 +4,17 @@
 
 エレベータ業界から広告業界を経て、教育業界に移りました。
 
-#### Projects
+#### Games
 
 **[木星がもどるまで](https://mokusei-game.pages.dev)**
 
 届かなかった手紙と、木星の星空をめぐる物語です。
+
+**[金星は二度とおる](https://kinsei-game.pages.dev/)**
+
+十四年、確認を待っていた原稿と、金星の夜明けをめぐる物語です。
+
+#### Projects
 
 **[your-turn](https://github.com/ryusukeokimatsu/your-turn)**
 
