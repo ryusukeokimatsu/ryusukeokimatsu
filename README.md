@@ -14,6 +14,8 @@
 
 十四年、確認を待っていた原稿と、金星の夜明けをめぐる物語です。
 
+続く...
+
 #### Projects
 
 **[your-turn](https://github.com/ryusukeokimatsu/your-turn)**
