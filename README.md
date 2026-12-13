@@ -1,10 +1,10 @@
-### OKIMATSU Ryusuke
+## OKIMATSU Ryusuke
 
 ソフトウェアエンジニアです。
 
 エレベータ業界から広告業界を経て、教育業界に移りました。
 
-#### Games
+### 🎮️ Games
 
 **[木星がもどるまで](https://mokusei-game.pages.dev)**
 
@@ -14,15 +14,17 @@
 
 十四年、確認を待っていた原稿と、金星の夜明けをめぐる物語です。
 
-（続く...）
+...
 
-#### Projects
+**[Solar System Jukebox](https://planet-series-music.pages.dev/)**
+
+### 📝 Projects
 
 **[your-turn](https://github.com/ryusukeokimatsu/your-turn)**
 
 自分の判断待ちをブラウザ上の個人用ボード 1 枚に集める、「判断の集約」を行う Claude Code プラグインです。
 
-#### Writing
+### ✒️ Writing
 
 - [Claude Codeの判断待ちを集約し、65件の判断ログを集計した](https://zenn.dev/ryskokmt/articles/db91969413acf9) — Zenn（個人）
 - [ソフトウェアを作るコストが下がっても、持ち続けるコストは下がるのか](https://zenn.dev/ryskokmt/articles/78e7a78475c382) — Zenn（個人）
