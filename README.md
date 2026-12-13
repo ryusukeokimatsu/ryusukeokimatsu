@@ -16,7 +16,11 @@
 
 ...
 
+### 🎶 Music
+
 **[Solar System Jukebox](https://planet-series-music.pages.dev/)**
+
+作った曲たちです。
 
 ### 📝 Projects
 
