@@ -18,7 +18,7 @@
 
 ### 🎶 Music
 
-**[Solar System Jukebox](https://planet-series-music.pages.dev/)**
+**[Solar System Jukebox](https://solar-system-jukebox.pages.dev/)**
 
 作った曲たちです。
 
