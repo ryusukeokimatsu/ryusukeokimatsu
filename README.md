@@ -4,6 +4,8 @@
 
 エレベータ業界から広告業界を経て、教育業界に移りました。
 
+<img src="goma-roam.gif" width="448" alt="ごま">
+
 ### 🎮️ Games
 
 **[木星がもどるまで](https://mokusei-game.pages.dev)**
